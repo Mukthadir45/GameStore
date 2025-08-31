@@ -1,0 +1,151 @@
+.Hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.HeroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.HeroContent {
+  position: absolute;
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.HeroTitle {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.HeroSubtitle {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.HeroButton {
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.HeroButton:hover {
+  background-color: white;
+  color: red;
+}
+
+.GamesSection {
+  padding: 50px 80px;
+  background: #0b1622;
+  color: white;
+}
+
+.GamesHeading {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.GameCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.GameCard {
+  background: #1b2838;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.GameCard:hover {
+  transform: translateY(-5px);
+}
+
+.GameImage {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.GameInfo {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.GameTitle {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.GameBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Discount {
+  background: #4cbb17;  
+  padding: 5px 10px;
+  font-weight: bold;
+  border-radius: 3px;
+  font-size: 0.9rem;
+}
+
+.Price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #e6e6e6;
+}
+
+.GetButton {
+  background: #ff0000;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.GetButton:hover {
+  background: #cc0000;
+}
+
+.GameSearch {
+  width: 50%;
+  padding: 10px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #1a1a1a;
+  color: white;
+  font-size: 1rem;
+}
+
+.GameSearch:focus {
+  outline: none;
+  border-color: #e60023;
+}

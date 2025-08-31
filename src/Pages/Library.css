@@ -1,0 +1,62 @@
+.LibraryPage {
+  background: #0b0c10;
+  color: white;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.LibraryPage h2 {
+  font-size: 2rem;
+  margin-top: 55px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.LibraryList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.LibraryItem {
+  display: flex;
+  align-items: center;
+  background: #1a1a1d;
+  border-radius: 10px;
+  padding: 15px 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.LibraryItem:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+}
+
+.LibraryImage {
+  width: 200px;
+  
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.LibraryTitle {
+  flex-grow: 1;
+  font-size: 30px;
+}
+
+.PlayButton {
+  background: #e60023;
+  color: white;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 20px;
+  margin-left: auto;  
+}
+
+.PlayButton:hover {
+  background: #ff0033;
+}

@@ -1,0 +1,64 @@
+
+.NavBar {
+  position: fixed;      
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  z-index: 1000;
+  background: rgba(255, 0, 0, 0.132); 
+    backdrop-filter: blur(10px);     
+  -webkit-backdrop-filter: blur(10px); 
+  
+}
+
+
+
+
+.LogoLink {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  
+}
+
+
+
+.LogoText {
+  font-size: 33px;
+  font-weight: bold;
+  color: rgb(255, 28, 28);
+}
+
+
+.Menu {
+  display: flex;
+  list-style: none;
+  padding-left: 140px;
+}
+
+.List {
+  margin-left: 150px;
+}
+
+.List a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  padding: 8px 15px;       
+  border-radius: 5px;
+  transition: color 0.3s ease;
+  font-size: 16px;
+  font-family:fantasy;
+}
+
+.List a:hover {
+  height: 30px;
+  color: red;
+   background-color: white; 
+  
+  
+ 
+}

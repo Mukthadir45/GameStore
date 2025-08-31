@@ -1,0 +1,85 @@
+.GameDetails {
+  background: #0b0c10;
+  color: white;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+
+.GameDetails .Banner {
+  width: 100%;
+  height: 380px;            
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  margin-top: 50px;
+}
+
+.GameDetails .BannerImage {
+  width: 100%;
+  height: 100%;            
+  object-fit: cover;
+  object-position: center 40%;  
+  display: block;
+}
+
+
+
+.GameDetails .DetailsContent {
+  max-width: 900px;
+  margin: auto;
+}
+
+.GameDetails .GameTitle {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.GameDetails .GameDescription {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.GameDetails .Price {
+  font-size: 1.3rem;
+  margin: 15px 0;
+  color: #00ff99;
+}
+
+.GameDetails .Specs {
+  margin-bottom: 25px;
+}
+
+.GameDetails .BuyButton {
+  background: #e60023;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.GameDetails .BuyButton:hover {
+  background: #ff0033;
+}
+
+.GameDetails .ScreenshotsTitle {
+  margin-top: 40px;
+  font-size: 1.5rem;
+}
+
+.GameDetails .Screenshots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.GameDetails .Screenshot {
+  width: 400px;
+  border-radius: 8px;
+}

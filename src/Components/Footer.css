@@ -1,0 +1,13 @@
+.Footer {
+  background: rgba(0, 0, 0, 1);
+  color: #aaa;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  
+  
+}
+
+.Footer p {
+  margin: 0;
+}

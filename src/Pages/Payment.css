@@ -1,0 +1,61 @@
+.PaymentPage {
+  background: #0b0c10;
+  color: white;
+  height: 78vh;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.PaymentContainer {
+  background: #1c1f26;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  margin-top: 50px;
+}
+
+.PaymentContainer h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #f5f5f5;
+}
+
+.PaymentSummary {
+  background: #2a2e38;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.PaymentSummary p {
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.PaymentSummary strong {
+  color: #00ff99;
+}
+
+.PayButton {
+  background: #e60023;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+.PayButton:hover {
+  background: #ff0033;
+}
